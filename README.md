@@ -1,90 +1,124 @@
 
+<div align="center">
+
 # Hi, I'm Nidarshana R S 👋
 
-### Integrated M.Sc. Software Systems Student | PSG Tech | Aspiring Software Engineer
+### Integrated M.Sc. Software Systems Student | PSG Tech
 
-🎓 Pursuing Integrated M.Sc. Software Systems at PSG College of Technology (2024–2029).
+**Aspiring Software Engineer | AI/ML Enthusiast | Problem Solver**
 
-💻 Interested in Software Development, Artificial Intelligence, Machine Learning and Data Analytics.
+📍 Coimbatore, India
 
-🚀 Passionate about building practical projects and learning new technologies.
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Integrated M.Sc. Software Systems Student at PSG Tech
-- 🌱 Currently improving my Data Structures & Algorithms skills
-- 💡 Interested in AI/ML, Data Analytics and Software Engineering
-- 🔍 Exploring real-world technical challenges through projects
-- 📍 Coimbatore, India
+- 🎓 Pursuing Integrated M.Sc. Software Systems at **PSG College of Technology (2024–2029)**.
+- 💻 Interested in Software Development, Artificial Intelligence, Machine Learning and Data Analytics.
+- 🚀 Building practical projects using Java, Python and modern technologies.
+- 🌱 Currently strengthening my Data Structures & Algorithms and problem-solving skills.
+- 🔍 Always curious to explore new technologies and solve real-world problems.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Programming Languages**
-- Python
-- Java
-- C
-- C++
+<div align="center">
 
-**Tools & Technologies**
-- Git & GitHub
-- Linux
-- MySQL
-- MongoDB
-- JavaFX
-- Streamlit
+### Programming Languages
 
-**Areas of Interest**
-- Artificial Intelligence & Machine Learning
-- Data Analytics
-- Software Development
-- Big Data Technologies
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
+
+### Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql,mongodb" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. SecureVault Password Manager
-- Java-based password management application.
-- Features authentication, 2FA, password generation and security analysis.
-- Technologies: Java, JavaFX, SQLite.
+### 🔐 SecureVault – Password Manager
+A Java-based password management application featuring:
+- User authentication and two-factor authentication.
+- Password generation and strength checking.
+- Password health analysis and backup/restore.
 
-### 2. Multi-Robot Warehouse
-- A 3D warehouse simulation involving multiple autonomous robots.
-- Explores robot coordination and intelligent task allocation.
-- Technologies: Godot, Python, Reinforcement Learning.
+**Tech:** Java | JavaFX | SQLite
 
-### 3. MediLens AI
-- AI-powered healthcare image analysis project.
-- Technologies: Python, Machine Learning, Deep Learning, Computer Vision.
+### 🤖 Multi-Robot Warehouse Simulation
+A 3D warehouse simulation exploring autonomous robots, intelligent task allocation and coordination.
 
-### 4. GeoPulse
-- Big Data project for geospatial traffic intelligence.
-- Technologies: PostGIS, MinIO, Apache Spark, Kafka.
+**Tech:** Godot | Python | Reinforcement Learning
 
-### 5. AQI Predictive Analytics
-- Air quality analysis and prediction using historical data.
-- Technologies: Python, Machine Learning, Streamlit.
+### 🏥 MediLens AI
+An AI-powered healthcare image analysis project exploring medical image analysis and disease detection.
+
+**Tech:** Python | Machine Learning | Deep Learning | Computer Vision
+
+[View Repository](https://github.com/Nidar27-rs/medilens-ai)
+
+### 🌍 GeoPulse – Big Data Analytics
+A geospatial traffic intelligence project involving traffic monitoring, congestion analysis and data processing.
+
+**Tech:** PostGIS | MinIO | Apache Spark | Kafka
+
+[View Repository](https://github.com/cannis-nikitha/GeoPulse)
+
+### 🌫️ AQI Predictive Analytics
+A machine learning project for air quality analysis and prediction using historical environmental data.
+
+**Tech:** Python | Machine Learning | Streamlit
+
+[View Repository](https://github.com/forgeth2006/aqi-predictive-analytics)
 
 ---
 
 ## 📚 Currently Learning
 
 - Data Structures & Algorithms
+- Advanced Java and Python
 - Machine Learning
 - Database Management Systems
 - Problem Solving
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Statistics
 
-- GitHub: [Nidar27-rs](https://github.com/Nidar27-rs)
-- LinkedIn: (https://www.linkedin.com/in/nidarshana-rs/)
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Nidar27-rs&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidar27-rs&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/nidarshana-rs/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://github.com/Nidar27-rs">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ **Thanks for visiting my profile!**
+
+*Always learning. Always building. Always growing.*
+
+</div>
