@@ -25,7 +25,6 @@
 
 **Programming Languages**
 - Python
-- Java
 - C
 - C++
 
@@ -34,15 +33,12 @@
 - Linux
 - MySQL
 - MongoDB
-- JavaFX
-- Streamlit
 
 **Areas of Interest**
 - Artificial Intelligence & Machine Learning
 - Data Analytics
 - Software Development
-- Big Data Technologies
-
+  
 ---
 
 ## 🚀 Featured Projects
@@ -60,21 +56,11 @@
 ### 3. MediLens AI
 - AI-powered healthcare image analysis project.
 - Technologies: Python, Machine Learning, Deep Learning, Computer Vision.
-
-### 4. GeoPulse
-- Big Data project for geospatial traffic intelligence.
-- Technologies: PostGIS, MinIO, Apache Spark, Kafka.
-
-### 5. AQI Predictive Analytics
-- Air quality analysis and prediction using historical data.
-- Technologies: Python, Machine Learning, Streamlit.
-
 ---
 
 ## 📚 Currently Learning
 
 - Data Structures & Algorithms
-- Advanced Java and Python
 - Machine Learning
 - Database Management Systems
 - Problem Solving
@@ -84,7 +70,7 @@
 ## 🤝 Connect With Me
 
 - GitHub: [Nidar27-rs](https://github.com/Nidar27-rs)
-- LinkedIn: [Add your LinkedIn profile URL here]
+- LinkedIn: [https://www.linkedin.com/in/nidarshana-rs/]
 
 ---
 
